@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Maksat Akberov
 
-<!--
-**AkberovMaksat/AkberovMaksat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Focus:** Computational Mathematics, Quantitative Modeling & Scientific Computing.
 
-Here are some ideas to get you started:
+Currently building from-scratch numerical implementations, stability analyses, and performance benchmarks across **Python**, **C++20**, and **Julia**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack
+* **Languages:** Python, C++20, Julia
+* **Scientific & Numerical Libraries:** NumPy, SciPy, SymPy, Eigen, LinearAlgebra.jl, Makie.jl
+* **Tools & Testing:** CMake, GoogleTest, Pytest, Git, Jupyter
+
+#### Current Focus
+* **linear-algebra-gilbert-strang-4e** — Cross-language implementations and benchmarks based on Gilbert Strang's *Introduction to Linear Algebra (4th Ed.)*.
